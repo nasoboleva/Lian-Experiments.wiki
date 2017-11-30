@@ -11,7 +11,8 @@ Analyzing differences between LIAN implementations _[with-BT](https://github.com
 * Execs
     1. LIAN.exe 2017-11-22
     2. LIAN_bt.exe 2017-11-27
-
+* Tests per Map: 20
+* Time Limit: 120
 ## Results
 
 Adding Tie Breaker slows algorithm by 23 %, expands memory by 1% and shortens the path by 0.1%.
